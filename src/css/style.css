@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+:root {
+  --background: #f8fafc;
+  --primary: #2563eb;
+  --text: #0f172a;
+  --success: #16a34a;
+  --warning: #facc15;
+  --danger: #dc2626;
+}
+body {
+  background: var(--background);
+  padding: 16px;
+}
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--background);
+}
+.logo i {
+  font-size: 24px;
+  background: var(--warning);
+  padding: 5px;
+  border-radius: 10px;
+}
+.logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  font-style: bold;
+  color: var(--primary);
+}
+.menu {
+  display: flex;
+  gap: 16px;
+  margin: 8px 0;
+}
+.menu a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  font-family: "DM Sans", sans-serif;
+  padding-bottom: 3px;
+  color: inherit;
+  border-bottom: 2px solid transparent;
+}
+.menu a:hover {
+  border-bottom: 2px solid var(--text);
+  color: var(--success);
+}
+.title-container {
+  display: none;
+}
+.title-priority {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.title-priority i {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--primary);
+  rotate: 90deg;
+}
+.title-priority h2 {
+  font-size: 18px;
+  font-weight: 600;
+  font-style: bold;
+  color: var(--text);
+}
+.content-card {
+  background: var(--success);
+  padding: 12px;
+  border-radius: 8px;
+}
+.task {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.task input {
+  width: 16px;
+  height: 16px;
+}
+.task p {
+  font-size: 16px;
+  font-weight: 600;
+  font-family: "DM Sans", sans-serif;
+  color: var(--background);
+}
+.information-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (min-width: 600px) and (max-width: 1220px) {
+  .title-container {
+    justify-content: space-between;
+    display: flex;
+  }
+  .title-task {
+    display: flex;
+    gap: 30px;
+  }
+}
