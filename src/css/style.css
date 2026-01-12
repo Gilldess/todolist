@@ -7,14 +7,14 @@
 :root {
   --background: #f8fafc;
   --primary: #2563eb;
+  --secondary: #facc15;
   --text: #0f172a;
   --success: #16a34a;
-  --warning: #facc15;
   --danger: #dc2626;
 }
 body {
   background: var(--background);
-  padding: 16px;
+  padding: 12px;
 }
 nav {
   display: flex;
@@ -29,33 +29,102 @@ nav {
 }
 .logo i {
   font-size: 24px;
-  background: var(--warning);
+  background: var(--secondary);
   padding: 5px;
   border-radius: 10px;
 }
 .logo h1 {
   font-size: 24px;
-  font-weight: 700;
+  font-weight: 600;
   font-style: bold;
   color: var(--primary);
 }
 .menu {
   display: flex;
+  align-items: center;
   gap: 16px;
+}
+.container-menu {
+  display: flex;
   margin: 8px 0;
+  align-items: center;
+  justify-content: space-between;
 }
 .menu a {
   text-decoration: none;
   font-size: 16px;
-  font-weight: 700;
-  font-family: "DM Sans", sans-serif;
-  padding-bottom: 3px;
+  font-weight: 500;
+  font-family: "Poppins", sans-serif;
+  padding-bottom: 4px;
   color: inherit;
-  border-bottom: 2px solid transparent;
+  position: relative;
+  transition: width 0.5s;
 }
-.menu a:hover {
-  border-bottom: 2px solid var(--text);
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.5s;
+}
+.menu a.default::after {
+  width: 100%;
+}
+.menu a.default {
   color: var(--success);
+}
+.menu a.default:hover {
+  color: var(--primary);
+} 
+.menu a.default:hover::after {
+  background: var(--text);
+} 
+.menu a:hover {
+  color: var(--success);
+}
+.menu a:hover::after {
+  width: 100%;
+}
+.menu:hover a.default:not(:hover)::after {
+  width: 0;
+}
+.menu:hover a.default:not(:hover) {
+  color: var(--text);
+}
+
+.action {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.action i:first-child {
+  background: var(--danger);
+  color: var(--background);
+  padding: 8px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.action i:last-child {
+  background: var(--success);
+  color: var(--background);
+  padding: 8px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.container-priority {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+.priority-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 .title-container {
   display: none;
@@ -64,29 +133,30 @@ nav {
   display: flex;
   align-items: center;
   gap: 4px;
-  margin-bottom: 12px;
 }
 .title-priority i {
   font-size: 18px;
   font-weight: 600;
-  color: var(--primary);
+  color: var(--text);
   rotate: 90deg;
 }
 .title-priority h2 {
   font-size: 18px;
   font-weight: 600;
   font-style: bold;
-  color: var(--text);
+  color: var(--primary);
 }
 .content-card {
-  background: var(--success);
-  padding: 12px;
+  background: var(--background);
+  padding: 8px;
   border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
 }
 .task {
   display: flex;
-  gap: 4px;
+  gap: 8px;
   align-items: center;
+  margin-bottom: 12px;
 }
 .task input {
   width: 16px;
@@ -94,9 +164,9 @@ nav {
 }
 .task p {
   font-size: 16px;
-  font-weight: 600;
+  font-weight: 700;
   font-family: "DM Sans", sans-serif;
-  color: var(--background);
+  color: var(--text);
 }
 .information-card {
   display: flex;
@@ -106,16 +176,150 @@ nav {
 .profile {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 4px;
+}
+.profile i {
+  font-size: 26px;
+  color: var(--primary);
+}
+.ket-pp p:first-child {
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "poppins", sans-serif;
+  color: var(--text);
+}
+.ket-pp p:last-child {
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "DM Sans", sans-serif;
+  color: var(--success);
+}
+.information-card p {
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "DM Sans", sans-serif;
+  color: var(--text);
+}
+.status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: var(--success);
+  color: var(--background)!important;
+}
+.information-card i:last-child {
+  font-size: 20px;
+  color: var(--danger);
+  cursor: pointer;
 }
 
-@media (min-width: 600px) and (max-width: 1220px) {
-  .title-container {
-    justify-content: space-between;
+@media (min-width: 600px) and (max-width: 2600px) {
+  body {
+    padding: 20px 32px;
+  }
+  .logo i {
+    font-size: 32px;
+  }
+  .logo h1 {
+    font-size: 32px;
+    font-weight: 700;
+  }
+  .container-menu {
     display: flex;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .container-menu a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "poppins", sans-serif;
+    padding-bottom: 3px;
+    color: inherit;
+    border-bottom: 2px solid transparent;
+  }
+  .container-menu a:hover {
+    border-bottom: 2px solid var(--text);
+    color: var(--success);
+  }
+  .menu {
+    gap: 20px;
+  }
+  .action {
+    gap: 12px;
+  }
+  .action i:first-child,
+  .action i:last-child {
+    font-size: 20px;
+  }
+  .title-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 12px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--text);
+  }
+  .title-container p {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: "DM Sans", sans-serif;
+    color: var(--text);
   }
   .title-task {
     display: flex;
-    gap: 30px;
+    gap: 70px;
+    align-items: center;
+    padding-right: 60px;
+  }
+  .priority-card {
+    gap: 20px;
+  }
+  .title-priority {
+    margin-top: 8px;
+  }
+  .title-priority i {
+    font-size: 28px;
+    font-weight: 700;
+  }
+  .title-priority h2 {
+    font-size: 28px;
+    font-weight: 700;
+  }
+  .content-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+  }
+  .task {
+    margin-bottom: 0;
+    gap: 12px;
+  }
+  .task p {
+    font-size: 20px;
+  }
+  .status {
+    padding: 8px 12px;
+  }
+  .information-card {
+    gap: 16px;
+  }
+  .profile {
+    gap: 8px;
+  }
+  .profile i {
+    font-size: 26px;
+    color: var(--primary);
+  }
+  .ket-pp p:first-child {
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .ket-pp p:last-child {
+    font-size: 14px;
+  }
+  .information-card p {
+    font-size: 16px;
   }
 }

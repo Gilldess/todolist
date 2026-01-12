@@ -20,12 +20,18 @@
     <header>
       <nav class="navbar">
         <div class="logo">
-          <i class='bx bx-medal-star-alt'></i>
+          <i class="bx bx-medal-star-alt"></i>
           <h1>To-Do-List</h1>
         </div>
-        <div class="menu">
-          <a href="#">Projects</a>
-          <a href="#">Done</a>
+        <div class="container-menu">
+          <div class="menu">
+            <a href="#project" class="default">Projects</a>
+            <a href="done.html">Done</a>
+          </div>
+          <div class="action">
+            <i class="bx bx-trash"></i>
+            <i class="bx bx-feather-plus"></i>
+          </div>
         </div>
       </nav>
     </header>
@@ -37,37 +43,150 @@
             <p>Name</p>
             <p>Date</p>
             <p>Status</p>
-            <p>Delet all</p>
-            <p>Add</p>
           </div>
         </div>
-        <div class="container-priority">
-          <div class="title-priority">
-            <i class='bx  bx-chevron-right'></i> 
-            <h2>High Priority</h2>
-          </div>
-          <div class="content-priority">
-            <div class="content-card">
-              <div class="task">
-                <input type="checkbox" name="checkbox"/>
-                <p>tasks Lorem ipsum dolor sit amet.</p>
-              </div>
-              <div class="information-card">
-                <div class="profile">
-                  <i class='bx  bx-user-circle'></i>
-                  <div class="status-pp">
-                    <p>name</p>
-                    <p>admin</p>
-                  </div>
+        <div id="project" class="container-priority">
+          <div class="priority-card">
+            <div class="title-priority">
+              <i class="bx bx-chevron-right"></i>
+              <h2>High Priority</h2>
+            </div>
+            <div class="content-priority">
+              <div class="content-card">
+                <div class="task">
+                  <input type="checkbox" name="checkbox" />
+                  <p>tasks Lorem ipsum dolor sit amet.</p>
                 </div>
-                <p>date</p>
-                <p>status</p>
-                <p>delet</p>
+                <div class="information-card">
+                  <div class="profile">
+                    <i class="bx bx-user-circle"></i>
+                    <div class="ket-pp">
+                      <p>name</p>
+                      <p>admin</p>
+                    </div>
+                  </div>
+                  <p>12/12/2022</p>
+                  <p class="status">inprogress</p>
+                  <i class="bx bx-trash-alt"></i>
+                </div>
+              </div>
+            </div>
+            <div class="content-priority">
+              <div class="content-card">
+                <div class="task">
+                  <input type="checkbox" name="checkbox" />
+                  <p>tasks Lorem ipsum dolor sit amet.</p>
+                </div>
+                <div class="information-card">
+                  <div class="profile">
+                    <i class="bx bx-user-circle"></i>
+                    <div class="ket-pp">
+                      <p>name</p>
+                      <p>admin</p>
+                    </div>
+                  </div>
+                  <p>12/12/2022</p>
+                  <p class="status">inprogress</p>
+                  <i class="bx bx-trash-alt"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--  -->
+          <div class="priority-card">
+            <div class="title-priority">
+              <i class="bx bx-chevron-right"></i>
+              <h2>Medium Priority</h2>
+            </div>
+            <div class="content-priority">
+              <div class="content-card">
+                <div class="task">
+                  <input type="checkbox" name="checkbox" />
+                  <p>tasks Lorem ipsum dolor sit amet.</p>
+                </div>
+                <div class="information-card">
+                  <div class="profile">
+                    <i class="bx bx-user-circle"></i>
+                    <div class="ket-pp">
+                      <p>name</p>
+                      <p>admin</p>
+                    </div>
+                  </div>
+                  <p>12/12/2022</p>
+                  <p class="status">inprogress</p>
+                  <i class="bx bx-trash-alt"></i>
+                </div>
+              </div>
+            </div>
+            <div class="content-priority">
+              <div class="content-card">
+                <div class="task">
+                  <input type="checkbox" name="checkbox" />
+                  <p>tasks Lorem ipsum dolor sit amet.</p>
+                </div>
+                <div class="information-card">
+                  <div class="profile">
+                    <i class="bx bx-user-circle"></i>
+                    <div class="ket-pp">
+                      <p>name</p>
+                      <p>admin</p>
+                    </div>
+                  </div>
+                  <p>12/12/2022</p>
+                  <p class="status">inprogress</p>
+                  <i class="bx bx-trash-alt"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--  -->
+          <div class="priority-card">
+            <div class="title-priority">
+              <i class="bx bx-chevron-right"></i>
+              <h2>Low Priority</h2>
+            </div>
+            <div class="content-priority">
+              <div class="content-card">
+                <div class="task">
+                  <input type="checkbox" name="checkbox" />
+                  <p>tasks Lorem ipsum dolor sit amet.</p>
+                </div>
+                <div class="information-card">
+                  <div class="profile">
+                    <i class="bx bx-user-circle"></i>
+                    <div class="ket-pp">
+                      <p>name</p>
+                      <p>admin</p>
+                    </div>
+                  </div>
+                  <p>12/12/2022</p>
+                  <p class="status">inprogress</p>
+                  <i class="bx bx-trash-alt"></i>
+                </div>
+              </div>
+            </div>
+            <div class="content-priority">
+              <div class="content-card">
+                <div class="task">
+                  <input type="checkbox" name="checkbox" />
+                  <p>tasks Lorem ipsum dolor sit amet.</p>
+                </div>
+                <div class="information-card">
+                  <div class="profile">
+                    <i class="bx bx-user-circle"></i>
+                    <div class="ket-pp">
+                      <p>name</p>
+                      <p>admin</p>
+                    </div>
+                  </div>
+                  <p>12/12/2022</p>
+                  <p class="status">inprogress</p>
+                  <i class="bx bx-trash-alt"></i>
+                </div>
               </div>
             </div>
           </div>
         </div>
-        <div></div>
       </div>
     </main>
   </body>
