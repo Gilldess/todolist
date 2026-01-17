@@ -29,8 +29,8 @@
             <a href="done.html">Done</a>
           </div>
           <div class="action">
-            <i class="bx bx-trash"></i>
-            <i class="bx bx-feather-plus"></i>
+            <i id="delet-all" class="bx bx-trash"></i>
+            <i id="add-list" class="bx bx-feather-plus"></i>
           </div>
         </div>
       </nav>
@@ -45,52 +45,13 @@
             <p>Status</p>
           </div>
         </div>
-        <div id="project" class="container-priority">
+        <div id="container-card" class="container-priority">
           <div class="priority-card">
             <div class="title-priority">
               <i class="bx bx-chevron-right"></i>
               <h2>High Priority</h2>
             </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                  <p class="status">inprogress</p>
-                  <i class="bx bx-trash-alt"></i>
-                </div>
-              </div>
-            </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                  <p class="status">inprogress</p>
-                  <i class="bx bx-trash-alt"></i>
-                </div>
-              </div>
-            </div>
+            <div id="high" class="content-priority"></div>
           </div>
           <!--  -->
           <div class="priority-card">
@@ -98,46 +59,7 @@
               <i class="bx bx-chevron-right"></i>
               <h2>Medium Priority</h2>
             </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                  <p class="status">inprogress</p>
-                  <i class="bx bx-trash-alt"></i>
-                </div>
-              </div>
-            </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                  <p class="status">inprogress</p>
-                  <i class="bx bx-trash-alt"></i>
-                </div>
-              </div>
-            </div>
+            <div id="medium" class="content-priority"></div>
           </div>
           <!--  -->
           <div class="priority-card">
@@ -145,49 +67,48 @@
               <i class="bx bx-chevron-right"></i>
               <h2>Low Priority</h2>
             </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                  <p class="status">inprogress</p>
-                  <i class="bx bx-trash-alt"></i>
-                </div>
-              </div>
-            </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                  <p class="status">inprogress</p>
-                  <i class="bx bx-trash-alt"></i>
-                </div>
-              </div>
-            </div>
+            <div id="low" class="content-priority"></div>
           </div>
         </div>
       </div>
     </main>
+    <div id="popup" class="popup">
+      <div class="popup-content">
+        <div class="nav-popup">
+          <h2>Add Your list</h2>
+          <i id="close" class="bx bx-x"></i>
+        </div>
+        <form class="form-popup" id="form-list">
+          <div class="input">
+            <label for="name">Name</label>
+            <input type="text" name="name" required />
+          </div>
+          <div class="input">
+            <label for="position">Position</label>
+            <input type="text" name="position" required />
+          </div>
+          <div class="input">
+            <label for="date">Date</label>
+            <input type="date" name="date" required />
+          </div>
+          <div class="input">
+            <label for="priority">Priority</label>
+            <select name="priority" required>
+              <option value="high">High</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </div>
+          <div class="input">
+            <label for="task">Task</label>
+            <textarea name="task" required></textarea>
+          </div>
+          <div class="btn">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+    </div>
   </body>
+  <script src="src/js/script.js"></script>
 </html>

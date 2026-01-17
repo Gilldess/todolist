@@ -29,7 +29,7 @@
             <a href="#" class="default">Done</a>
           </div>
           <div class="action">
-            <i class="bx bx-trash"></i>
+            <i id="delet-all" class="bx bx-trash"></i>
           </div>
         </div>
       </nav>
@@ -43,58 +43,21 @@
             <p>Date</p>
           </div>
         </div>
-        <div id="project" class="container-priority">
-            <div class="priority-card">
-                <div class="title-priority">
-                <i class="bx bx-chevron-right"></i>
-                <h2>High Priority</h2>
-                </div>
-                <div class="content-priority">
-                <div class="content-card">
-                    <div class="task">
-                    <input type="checkbox" name="checkbox" />
-                    <p>tasks Lorem ipsum dolor sit amet.</p>
-                    </div>
-                    <div class="information-card">
-                    <div class="profile">
-                        <i class="bx bx-user-circle"></i>
-                        <div class="ket-pp">
-                        <p>name</p>
-                        <p>admin</p>
-                        </div>
-                    </div>
-                    <p>12/12/2022</p>
-                    </div>
-                </div>
-                </div>
-                <div class="content-priority">
-                <!-- perlist -->
-                </div>
+        <div class="container-priority">
+          <div class="priority-card">
+            <div class="title-priority">
+              <i class="bx bx-chevron-right"></i>
+              <h2>High Priority</h2>
             </div>
+            <div class="content-priority" id="done-high"></div>
+          </div>
           <!--  -->
           <div class="priority-card">
             <div class="title-priority">
               <i class="bx bx-chevron-right"></i>
               <h2>Medium Priority</h2>
             </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                </div>
-              </div>
-            </div>
+            <div class="content-priority" id="done-medium"></div>
           </div>
           <!--  -->
           <div class="priority-card">
@@ -102,27 +65,12 @@
               <i class="bx bx-chevron-right"></i>
               <h2>Low Priority</h2>
             </div>
-            <div class="content-priority">
-              <div class="content-card">
-                <div class="task">
-                  <input type="checkbox" name="checkbox" />
-                  <p>tasks Lorem ipsum dolor sit amet.</p>
-                </div>
-                <div class="information-card">
-                  <div class="profile">
-                    <i class="bx bx-user-circle"></i>
-                    <div class="ket-pp">
-                      <p>name</p>
-                      <p>admin</p>
-                    </div>
-                  </div>
-                  <p>12/12/2022</p>
-                </div>
-              </div>
-            </div>
+
+            <div class="content-priority" id="done-low"></div>
           </div>
         </div>
       </div>
     </main>
   </body>
+  <script src="./src/js/done.js"></script>
 </html>

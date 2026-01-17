@@ -139,6 +139,11 @@ nav {
   border-radius: 8px;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
 }
+.content-priority {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
 .task {
   display: flex;
   gap: 8px;
@@ -187,12 +192,6 @@ nav {
   font-family: "DM Sans", sans-serif;
   color: var(--text);
 }
-.status {
-  padding: 4px 8px;
-  border-radius: 6px;
-  background: var(--success);
-  color: var(--background)!important;
-}
 .information-card i:last-child {
   font-size: 20px;
   color: var(--danger);
@@ -201,7 +200,7 @@ nav {
 
 @media (min-width: 600px) and (max-width: 2600px) {
   body {
-    padding: 20px 32px;
+    padding: 20px 36px;
   }
   .logo i {
     font-size: 32px;
@@ -281,9 +280,6 @@ nav {
   }
   .task p {
     font-size: 20px;
-  }
-  .status {
-    padding: 8px 12px;
   }
   .information-card {
     gap: 24px;

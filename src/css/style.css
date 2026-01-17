@@ -78,10 +78,10 @@ nav {
 }
 .menu a.default:hover {
   color: var(--primary);
-} 
+}
 .menu a.default:hover::after {
   background: var(--text);
-} 
+}
 .menu a:hover {
   color: var(--success);
 }
@@ -120,6 +120,11 @@ nav {
   display: flex;
   flex-direction: column;
   gap: 26px;
+}
+.content-priority {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 }
 .priority-card {
   display: flex;
@@ -201,17 +206,97 @@ nav {
   color: var(--text);
 }
 .status {
-  padding: 4px 8px;
+  padding: 4px;
   border-radius: 6px;
-  background: var(--success);
-  color: var(--background)!important;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "DM Sans", sans-serif;
+  color: var(--background) !important;
+  background: var(--primary);
+  field-sizing: content;
 }
 .information-card i:last-child {
   font-size: 20px;
   color: var(--danger);
   cursor: pointer;
 }
-
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.popup-content {
+  background: var(--background);
+  padding: 12px 16px;
+  border-radius: 8px;
+  min-width: 290px;
+}
+.nav-popup {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-popup h2 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+.form-popup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.input {
+  display: flex;
+  flex-direction: column;
+}
+.input label {
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "poppins", sans-serif;
+  color: var(--primary);
+}
+.input input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--text);
+}
+.input textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--text);
+  field-sizing: content;
+  min-block-size: 50px;
+  min-inline-size: 23ch;
+  max-inline-size: 55ch;
+}
+.input select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid var(--text);
+}
+.btn {
+  margin-top: 8px;
+}
+.btn button {
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  border: none;
+  background: var(--primary);
+  color: var(--background);
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "poppins", sans-serif;
+  cursor: pointer;
+}
 @media (min-width: 600px) and (max-width: 2600px) {
   body {
     padding: 20px 32px;
@@ -321,5 +406,13 @@ nav {
   }
   .information-card p {
     font-size: 16px;
+  }
+  .popup-content {
+    width: 500px;
+    padding: 32px 24px;
+  }
+  .nav-popup h2 {
+    font-size: 24px;
+    color: var(--text);
   }
 }
